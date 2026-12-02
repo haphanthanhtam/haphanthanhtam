@@ -18,12 +18,12 @@
     },
     "loading": {
       "available": true,
-      "version": "1.1.3",
+      "version": "1.1.4",
       "date": "02/12/2026",
       "size": "40,9 MB",
       "channel": "Windows 64-bit",
-      "file": "iLoading_Setup_v1.1.3.exe",
-      "sha256": "121518084F89CB95286FF0F9DB0BF346571CD615F1DC92C94A451ED0ACE40BD",
+      "file": "iLoading_Setup_v1.1.4.exe",
+      "sha256": "56632E265B999406905070AF03893D9A92B45BCED460FB115A2953FB23C8A10D",
       "notes": [
         "Tải một file, bấm đúp để cài, có biểu tượng ngoài màn hình",
         "Cập nhật nhanh hơn: gói nhỏ, tải từ máy chủ trong nước, hiện phần trăm khi tải và cài",
